@@ -1,0 +1,346 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.40,0:00:03.72,Default,,0,0,0,,Water...
+Dialogue: 0,0:00:04.56,0:00:05.80,Default,,0,0,0,,Earth...
+Dialogue: 0,0:00:06.52,0:00:07.88,Default,,0,0,0,,Fire...
+Dialogue: 0,0:00:08.36,0:00:09.72,Default,,0,0,0,,Air.
+Dialogue: 0,0:00:10.68,0:00:14.24,Default,,0,0,0,,Long ago, the four nations lived\Ntogether in harmony.
+Dialogue: 0,0:00:14.76,0:00:18.28,Default,,0,0,0,,Then everything changed\Nwhen the Fire Nation attacked.
+Dialogue: 0,0:00:18.84,0:00:22.32,Default,,0,0,0,,Only the Avatar, master of\Nall four elements, could stop them.
+Dialogue: 0,0:00:22.40,0:00:26.32,Default,,0,0,0,,But when the world needed him most,\Nhe vanished.
+Dialogue: 0,0:00:26.40,0:00:29.80,Default,,0,0,0,,100 years passed and my brother and I\Ndiscovered the new Avatar...
+Dialogue: 0,0:00:29.88,0:00:31.56,Default,,0,0,0,,An airbender named Aang.
+Dialogue: 0,0:00:31.64,0:00:33.64,Default,,0,0,0,,And although his airbending\Nskills are great
+Dialogue: 0,0:00:33.72,0:00:36.68,Default,,0,0,0,,he has a lot to learn before\Nhe's ready to save anyone.
+Dialogue: 0,0:00:37.24,0:00:41.08,Default,,0,0,0,,But I believe Aang can save the world.
+Dialogue: 0,0:00:46.00,0:00:48.20,Default,,0,0,0,,Previously on Avatar...
+Dialogue: 0,0:00:48.40,0:00:50.92,Default,,0,0,0,,You and Sokka have to go\Nwith Aang somewhere safe.
+Dialogue: 0,0:00:51.24,0:00:53.60,Default,,0,0,0,,It's the only way to keep hope alive.
+Dialogue: 0,0:00:53.68,0:00:57.04,Default,,0,0,0,,I'm going to join the Avatar,\Nand I'm going to help him defeat you.
+Dialogue: 0,0:00:57.24,0:01:00.92,Default,,0,0,0,,Since you're a full-blown traitor now\Nand you want me gone, why wait?
+Dialogue: 0,0:01:01.24,0:01:03.24,Default,,0,0,0,,Because I know my own destiny.
+Dialogue: 0,0:01:03.32,0:01:05.60,Default,,0,0,0,,Taking you down is the Avatar's destiny.
+Dialogue: 0,0:01:05.80,0:01:08.32,Default,,0,0,0,,I know just the place for us to go\Nwhere we'll be safe for a while.
+Dialogue: 0,0:01:08.64,0:01:10.32,Default,,0,0,0,,The Western Air Temple.
+Dialogue: 0,0:01:33.92,0:01:35.12,Default,,0,0,0,,This is humiliating.
+Dialogue: 0,0:01:35.20,0:01:37.28,Default,,0,0,0,,Do you mean getting thoroughly\Nspanked by the Fire Nation
+Dialogue: 0,0:01:37.40,0:01:40.08,Default,,0,0,0,,or having to walk all the way\Nto the Western Air Temple?
+Dialogue: 0,0:01:40.36,0:01:41.76,Default,,0,0,0,,Both.
+Dialogue: 0,0:01:42.08,0:01:44.68,Default,,0,0,0,,Sorry, guys, but Appa gets tired\Ncarrying all these people.
+Dialogue: 0,0:01:47.72,0:01:49.56,Default,,0,0,0,,I wonder how the rest of the troops are.
+Dialogue: 0,0:01:49.88,0:01:51.76,Default,,0,0,0,,They're probably on their way to a prison.
+Dialogue: 0,0:01:51.84,0:01:54.88,Default,,0,0,0,,Seems like my dad just got out,\Nnow he's going back in.
+Dialogue: 0,0:01:56.16,0:01:57.68,Default,,0,0,0,,I miss Pipsqueak.
+Dialogue: 0,0:01:57.76,0:02:00.48,Default,,0,0,0,,I miss not having blisters on my feet.
+Dialogue: 0,0:02:02.72,0:02:03.84,Default,,0,0,0,,Hey, we're here.
+Dialogue: 0,0:02:03.92,0:02:05.56,Default,,0,0,0,,I can feel it.
+Dialogue: 0,0:02:05.64,0:02:09.44,Default,,0,0,0,,I think your feet\Nneed their eyes checked.
+Dialogue: 0,0:02:10.40,0:02:13.68,Default,,0,0,0,,No, she's right, we are here.
+Dialogue: 0,0:02:16.16,0:02:19.28,Default,,0,0,0,,Wow, it's amazing.
+Dialogue: 0,0:02:53.28,0:02:56.12,Default,,0,0,0,,What a stunning view.
+Dialogue: 0,0:02:56.44,0:03:00.40,Default,,0,0,0,,The only view I'm interested in seeing is\Nthe Avatar in chains.
+Dialogue: 0,0:03:00.60,0:03:05.16,Default,,0,0,0,,You know, the Avatar hasn't been\Nseen for 100 years.
+Dialogue: 0,0:03:05.24,0:03:09.52,Default,,0,0,0,,The chances of finding him here\Nare very slim.
+Dialogue: 0,0:03:10.04,0:03:11.60,Default,,0,0,0,,First, we'll check each of\Nthe air temples.
+Dialogue: 0,0:03:11.68,0:03:12.84,Default,,0,0,0,,Then we'll scour the world,
+Dialogue: 0,0:03:12.92,0:03:15.44,Default,,0,0,0,,searching even the most remote locations\Nuntil we find him.
+Dialogue: 0,0:03:15.64,0:03:20.72,Default,,0,0,0,,Prince Zuko, it's only been a week since\Nyour banishment.
+Dialogue: 0,0:03:21.28,0:03:24.28,Default,,0,0,0,,You should take some time\Nto heal and rest.
+Dialogue: 0,0:03:24.36,0:03:27.48,Default,,0,0,0,,What else would I expect to hear from\Nthe laziest man in the Fire Nation?
+Dialogue: 0,0:03:30.80,0:03:33.92,Default,,0,0,0,,The only way to regain my honor\Nis to find the Avatar.
+Dialogue: 0,0:03:34.00,0:03:35.64,Default,,0,0,0,,So I will.
+Dialogue: 0,0:03:57.76,0:04:00.16,Default,,0,0,0,,It's so different from\Nthe Northern Air Temple.
+Dialogue: 0,0:04:00.24,0:04:02.04,Default,,0,0,0,,I wonder if there are any secret rooms.
+Dialogue: 0,0:04:02.36,0:04:03.60,Default,,0,0,0,,Let's go check it out.
+Dialogue: 0,0:04:08.72,0:04:11.92,Default,,0,0,0,,You guys go...\NI think we need to talk about some things.
+Dialogue: 0,0:04:13.16,0:04:14.72,Default,,0,0,0,,I'll race you, Duke.
+Dialogue: 0,0:04:14.80,0:04:17.56,Default,,0,0,0,,I told you, it's "The Duke."
+Dialogue: 0,0:04:17.64,0:04:18.60,Default,,0,0,0,,Why can't I go?
+Dialogue: 0,0:04:18.76,0:04:20.88,Default,,0,0,0,,We need to decide what we're gonna do now
+Dialogue: 0,0:04:21.00,0:04:23.76,Default,,0,0,0,,And since you're the Avatar,\Nmaybe you should be a part of this.
+Dialogue: 0,0:04:26.04,0:04:27.20,Default,,0,0,0,,Fair enough.
+Dialogue: 0,0:04:27.28,0:04:29.28,Default,,0,0,0,,So what's the new plan?
+Dialogue: 0,0:04:29.48,0:04:33.92,Default,,0,0,0,,Well, if you ask me,\Nthe new plan is the old plan.
+Dialogue: 0,0:04:34.00,0:04:35.92,Default,,0,0,0,,You just need to master all four elements
+Dialogue: 0,0:04:36.00,0:04:38.08,Default,,0,0,0,,and confront the Fire Lord\Nbefore the comet comes.
+Dialogue: 0,0:04:38.28,0:04:42.76,Default,,0,0,0,,Yeah, that's great,\Nno problem, I'll just do that.
+Dialogue: 0,0:04:43.00,0:04:45.12,Default,,0,0,0,,Aang, no one said it's gonna be easy.
+Dialogue: 0,0:04:45.40,0:04:47.16,Default,,0,0,0,,Well, it's not even gonna be possible.
+Dialogue: 0,0:04:47.24,0:04:49.64,Default,,0,0,0,,Where am I supposed to get\Na firebending teacher?
+Dialogue: 0,0:04:50.76,0:04:52.24,Default,,0,0,0,,We could look for Jeong Jeong.
+Dialogue: 0,0:04:52.44,0:04:54.44,Default,,0,0,0,,Yeah, right.
+Dialogue: 0,0:04:54.64,0:04:56.76,Default,,0,0,0,,Like we'll ever run into\NJeong Jeong again.
+Dialogue: 0,0:04:56.96,0:04:59.12,Default,,0,0,0,,Who's... Never mind.
+Dialogue: 0,0:04:59.20,0:05:01.04,Default,,0,0,0,,If it's important, I'll find out.
+Dialogue: 0,0:05:01.36,0:05:04.00,Default,,0,0,0,,Well, guess we can't\Ncome up with anybody.
+Dialogue: 0,0:05:04.20,0:05:07.72,Default,,0,0,0,,Why don't we just take a nice\Ntour around the temple?
+Dialogue: 0,0:05:10.12,0:05:11.40,Default,,0,0,0,,What's up with him?
+Dialogue: 0,0:05:12.80,0:05:15.68,Default,,0,0,0,,There's got to be someone\Nwho can teach him firebending.
+Dialogue: 0,0:05:19.36,0:05:21.44,Default,,0,0,0,,Hello, Zuko here.
+Dialogue: 0,0:05:21.52,0:05:24.60,Default,,0,0,0,,But I guess you probably already\Nknow me... Sort of.
+Dialogue: 0,0:05:24.72,0:05:28.96,Default,,0,0,0,,So, the thing is,\NI have a lot of firebending experience
+Dialogue: 0,0:05:29.04,0:05:31.24,Default,,0,0,0,,and I'm considered to be\Npretty good at it.
+Dialogue: 0,0:05:31.40,0:05:34.40,Default,,0,0,0,,Well, you've seen me...\NYou know, when I was attacking you?
+Dialogue: 0,0:05:34.84,0:05:37.32,Default,,0,0,0,,Yeah, I guess I should\Napologize for that.
+Dialogue: 0,0:05:37.40,0:05:39.20,Default,,0,0,0,,But anyway, I'm good now.
+Dialogue: 0,0:05:39.36,0:05:42.08,Default,,0,0,0,,I mean, I thought I was good before,\Nbut now I realize I was bad.
+Dialogue: 0,0:05:42.40,0:05:46.28,Default,,0,0,0,,But anyway...\NI think it's time I joined your group
+Dialogue: 0,0:05:46.60,0:05:48.88,Default,,0,0,0,,and taught the Avatar firebending.
+Dialogue: 0,0:05:54.48,0:05:56.52,Default,,0,0,0,,Well, what's your answer?
+Dialogue: 0,0:05:58.84,0:06:00.80,Default,,0,0,0,,Yeah, that's what I'd say too.
+Dialogue: 0,0:06:02.04,0:06:04.96,Default,,0,0,0,,How am I supposed to convince\Nthese people I'm on their side?
+Dialogue: 0,0:06:05.32,0:06:07.08,Default,,0,0,0,,What would uncle do?
+Dialogue: 0,0:06:07.16,0:06:10.40,Default,,0,0,0,,"Zuko, you have to look within yourself
+Dialogue: 0,0:06:10.64,0:06:13.64,Default,,0,0,0,,"To save yourself from your other self.
+Dialogue: 0,0:06:13.92,0:06:19.28,Default,,0,0,0,,"Only then will your true self\Nreveal itself."
+Dialogue: 0,0:06:21.76,0:06:24.40,Default,,0,0,0,,Even when I'm talking for him,\NI can't figure out what he means.
+Dialogue: 0,0:06:24.56,0:06:26.20,Default,,0,0,0,,What would Azula do?
+Dialogue: 0,0:06:26.32,0:06:30.36,Default,,0,0,0,,"Listen, Avatar, I can join your group
+Dialogue: 0,0:06:30.56,0:06:33.72,Default,,0,0,0,,"Or I can do something unspeakably\Nhorrible to you and your friends.
+Dialogue: 0,0:06:33.92,0:06:35.64,Default,,0,0,0,,"Your choice."
+Dialogue: 0,0:06:36.60,0:06:39.16,Default,,0,0,0,,I guess I'm not that good\Nat impersonations.
+Dialogue: 0,0:06:51.16,0:06:54.16,Default,,0,0,0,,Aang, can we talk about\Nyou learning firebending now?
+Dialogue: 0,0:06:54.36,0:06:55.56,Default,,0,0,0,,What?
+Dialogue: 0,0:06:55.64,0:06:58.40,Default,,0,0,0,,The wind is too loud in my ears.
+Dialogue: 0,0:06:58.52,0:07:01.04,Default,,0,0,0,,Check out this loop.
+Dialogue: 0,0:07:04.28,0:07:07.72,Default,,0,0,0,,Aang, I think we should be making\Nsome plans about our future.
+Dialogue: 0,0:07:07.92,0:07:12.36,Default,,0,0,0,,OK, we can do that\Nwhile I show you the giant Pai Sho table.
+Dialogue: 0,0:07:12.56,0:07:15.04,Default,,0,0,0,,And you're gonna love\Nthe all-day echo chamber.
+Dialogue: 0,0:07:15.24,0:07:16.80,Default,,0,0,0,,I think that'll have to wait.
+Dialogue: 0,0:07:23.12,0:07:25.72,Default,,0,0,0,,Hello, Zuko here.
+Dialogue: 0,0:07:31.56,0:07:33.72,Default,,0,0,0,,Hey, I heard you guys flying around\Ndown there,
+Dialogue: 0,0:07:33.80,0:07:36.44,Default,,0,0,0,,so I just thought I'd wait for you here.
+Dialogue: 0,0:07:46.52,0:07:48.72,Default,,0,0,0,,I know you must be surprised\Nto see me here.
+Dialogue: 0,0:07:49.16,0:07:51.92,Default,,0,0,0,,Not really, since you've\Nfollowed us all over the world.
+Dialogue: 0,0:07:52.28,0:07:54.96,Default,,0,0,0,,Right... Well...
+Dialogue: 0,0:07:55.16,0:07:59.64,Default,,0,0,0,,Anyway, what I wanted to tell\Nyou about is that I've changed
+Dialogue: 0,0:07:59.84,0:08:02.32,Default,,0,0,0,,and I, I'm good now.
+Dialogue: 0,0:08:02.40,0:08:04.00,Default,,0,0,0,,And, well, I think I should\Njoin your group.
+Dialogue: 0,0:08:04.20,0:08:06.00,Default,,0,0,0,,And I can teach firebending...
+Dialogue: 0,0:08:06.36,0:08:08.60,Default,,0,0,0,,To you.
+Dialogue: 0,0:08:09.92,0:08:10.96,Default,,0,0,0,,See, I...
+Dialogue: 0,0:08:11.12,0:08:12.52,Default,,0,0,0,,You want to what now?
+Dialogue: 0,0:08:12.64,0:08:15.80,Default,,0,0,0,,You can't possibly think that any of us\Nwould trust you, can you?
+Dialogue: 0,0:08:15.88,0:08:18.04,Default,,0,0,0,,I mean, how stupid do you think we are?
+Dialogue: 0,0:08:18.12,0:08:21.28,Default,,0,0,0,,Yeah, all you've ever done is try to\Nhunt us down and capture Aang.
+Dialogue: 0,0:08:21.36,0:08:23.00,Default,,0,0,0,,I've done some good things.
+Dialogue: 0,0:08:23.08,0:08:26.32,Default,,0,0,0,,I mean, I could've stolen your bison in\NBa Sing Se, but I set him free.
+Dialogue: 0,0:08:26.40,0:08:28.52,Default,,0,0,0,,That's something.
+Dialogue: 0,0:08:30.24,0:08:32.56,Default,,0,0,0,,Appa does seem to like him.
+Dialogue: 0,0:08:32.64,0:08:35.72,Default,,0,0,0,,He probably just covered himself in honey\Nor something so that Appa would lick him.
+Dialogue: 0,0:08:35.84,0:08:37.24,Default,,0,0,0,,I'm not buying it.
+Dialogue: 0,0:08:37.64,0:08:39.84,Default,,0,0,0,,I can understand why you wouldn't trust me
+Dialogue: 0,0:08:39.92,0:08:42.04,Default,,0,0,0,,and I know I've made some\Nmistakes in the past.
+Dialogue: 0,0:08:42.12,0:08:43.44,Default,,0,0,0,,Like when you attacked our village?
+Dialogue: 0,0:08:43.52,0:08:47.24,Default,,0,0,0,,Or when you stole my mother's necklace and\Nused it to track us down and capture us?
+Dialogue: 0,0:08:47.84,0:08:50.92,Default,,0,0,0,,Look, I admit I've done some awful things.
+Dialogue: 0,0:08:51.00,0:08:52.80,Default,,0,0,0,,I was wrong to try to capture you,
+Dialogue: 0,0:08:52.88,0:08:54.92,Default,,0,0,0,,and I'm sorry that I attacked\Nthe Water Tribe.
+Dialogue: 0,0:08:55.00,0:08:57.12,Default,,0,0,0,,And I never should've sent that\NFire Nation assassin after you.
+Dialogue: 0,0:08:57.32,0:08:58.84,Default,,0,0,0,,I'm gonna try to stop him.
+Dialogue: 0,0:08:58.92,0:09:00.88,Default,,0,0,0,,Wait, you sent Combustion Man after us?
+Dialogue: 0,0:09:01.20,0:09:03.56,Default,,0,0,0,,Well, that's not his name, but...
+Dialogue: 0,0:09:03.64,0:09:06.44,Default,,0,0,0,,Sorry, I didn't mean to\Ninsult your friend.
+Dialogue: 0,0:09:06.52,0:09:08.36,Default,,0,0,0,,He's not my friend.
+Dialogue: 0,0:09:08.44,0:09:11.84,Default,,0,0,0,,That guy locked me and Katara\Nin jail and tried to blow us all up.
+Dialogue: 0,0:09:13.52,0:09:15.64,Default,,0,0,0,,Why aren't you saying anything?
+Dialogue: 0,0:09:15.84,0:09:19.00,Default,,0,0,0,,You once said you thought\Nwe could be friends.
+Dialogue: 0,0:09:19.20,0:09:21.12,Default,,0,0,0,,You know I have good in me.
+Dialogue: 0,0:09:25.96,0:09:28.68,Default,,0,0,0,,There's no way we can trust you\Nafter everything you've done.
+Dialogue: 0,0:09:28.88,0:09:30.56,Default,,0,0,0,,We'll never let you join us.
+Dialogue: 0,0:09:31.72,0:09:34.16,Default,,0,0,0,,You need to get out of here, now.
+Dialogue: 0,0:09:36.84,0:09:40.20,Default,,0,0,0,,I'm trying to explain that\NI'm not that person anymore.
+Dialogue: 0,0:09:40.28,0:09:42.08,Default,,0,0,0,,Either you leave or we attack.
+Dialogue: 0,0:09:43.32,0:09:47.08,Default,,0,0,0,,If you won't accept me as a friend,\Nthen maybe you'll take me as a prisoner.
+Dialogue: 0,0:09:47.52,0:09:49.00,Default,,0,0,0,,No, we won't.
+Dialogue: 0,0:09:50.76,0:09:52.96,Default,,0,0,0,,Get out of here\Nand don't come back.
+Dialogue: 0,0:09:53.04,0:09:57.00,Default,,0,0,0,,And if we ever see you again...\NWell, we'd better not see you again.
+Dialogue: 0,0:10:13.08,0:10:15.60,Default,,0,0,0,,I can't believe how stupid I am.
+Dialogue: 0,0:10:15.68,0:10:17.32,Default,,0,0,0,,I mean, what was I thinking?
+Dialogue: 0,0:10:17.40,0:10:19.32,Default,,0,0,0,,Telling them I sent an assassin\Nafter them?
+Dialogue: 0,0:10:19.60,0:10:21.04,Default,,0,0,0,,Why didn't I just say Azula did that?
+Dialogue: 0,0:10:21.12,0:10:22.32,Default,,0,0,0,,They would've believed that.
+Dialogue: 0,0:10:22.40,0:10:24.28,Default,,0,0,0,,Stupid.
+Dialogue: 0,0:10:30.56,0:10:32.48,Default,,0,0,0,,Why would he try to\Nfool us like that?
+Dialogue: 0,0:10:32.56,0:10:35.20,Default,,0,0,0,,Obviously, he wants to\Nlead us into some kind of trap.
+Dialogue: 0,0:10:35.28,0:10:38.24,Default,,0,0,0,,This is just like when we were in\Nprison together in Ba Sing Se.
+Dialogue: 0,0:10:38.32,0:10:40.32,Default,,0,0,0,,He starts talking about his mother
+Dialogue: 0,0:10:40.40,0:10:42.36,Default,,0,0,0,,and making it seem like he's\Nan actual human being with feelings.
+Dialogue: 0,0:10:42.48,0:10:45.20,Default,,0,0,0,,He wants you to trust him\Nand feel sorry for him
+Dialogue: 0,0:10:45.28,0:10:48.00,Default,,0,0,0,,so you let your guard down,\Nthen he strikes.
+Dialogue: 0,0:10:48.64,0:10:50.96,Default,,0,0,0,,The thing is, it worked.
+Dialogue: 0,0:10:51.04,0:10:52.64,Default,,0,0,0,,I did feel sorry for him.
+Dialogue: 0,0:10:52.72,0:10:55.44,Default,,0,0,0,,I felt like he was really\Nconfused and hurt.
+Dialogue: 0,0:10:55.76,0:10:58.68,Default,,0,0,0,,But obviously when the time came\Nhe made his choice
+Dialogue: 0,0:10:58.88,0:11:00.80,Default,,0,0,0,,and we paid the price.
+Dialogue: 0,0:11:01.12,0:11:02.88,Default,,0,0,0,,We can't trust him.
+Dialogue: 0,0:11:02.96,0:11:04.52,Default,,0,0,0,,I kind of have a confession to make.
+Dialogue: 0,0:11:04.84,0:11:07.40,Default,,0,0,0,,Remember when you two were sick\Nand I got captured by Zhao?
+Dialogue: 0,0:11:07.60,0:11:09.28,Default,,0,0,0,,And you made us suck on frozen frogs?
+Dialogue: 0,0:11:09.36,0:11:10.96,Default,,0,0,0,,How could I forget?
+Dialogue: 0,0:11:11.04,0:11:14.68,Default,,0,0,0,,I had a wart on the flap that hangs down\Nfrom the back of my throat for a month.
+Dialogue: 0,0:11:15.24,0:11:18.88,Default,,0,0,0,,Sokka, I looked at it and told you\Nthere was nothing there.
+Dialogue: 0,0:11:18.96,0:11:21.80,Default,,0,0,0,,I could feel it...\NIt's my throatal flap.
+Dialogue: 0,0:11:22.20,0:11:26.24,Default,,0,0,0,,Anyway, when Zhao had me chained up,\Nit was Zuko who came in and got me out.
+Dialogue: 0,0:11:26.36,0:11:28.28,Default,,0,0,0,,He risked his life to save me.
+Dialogue: 0,0:11:28.48,0:11:32.12,Default,,0,0,0,,No way, I'm sure he only did it\Nso he could capture you himself.
+Dialogue: 0,0:11:32.20,0:11:34.52,Default,,0,0,0,,Yeah, face it, Aang,\Nyou're nothing but a big prize to him.
+Dialogue: 0,0:11:34.60,0:11:36.36,Default,,0,0,0,,You're probably right.
+Dialogue: 0,0:11:36.44,0:11:38.72,Default,,0,0,0,,And what was all that crazy\Nstuff about setting Appa free?
+Dialogue: 0,0:11:38.80,0:11:40.68,Default,,0,0,0,,What a liar.
+Dialogue: 0,0:11:40.76,0:11:41.76,Default,,0,0,0,,Actually, he wasn't lying.
+Dialogue: 0,0:11:42.88,0:11:44.32,Default,,0,0,0,,Hooray.
+Dialogue: 0,0:11:44.40,0:11:48.00,Default,,0,0,0,,In a lifetime of evil, at least he didn't\Nadd animal cruelty to the list.
+Dialogue: 0,0:11:48.08,0:11:52.16,Default,,0,0,0,,I'm just saying that considering his\Nmessed-up family and how he was raised
+Dialogue: 0,0:11:52.32,0:11:54.40,Default,,0,0,0,,he could've turned out a lot worse.
+Dialogue: 0,0:11:54.68,0:11:57.60,Default,,0,0,0,,You're right, Toph, let's go\Nfind him and give him a medal...
+Dialogue: 0,0:11:57.72,0:12:00.56,Default,,0,0,0,,The "not as much of a jerk\Nas you could've been" award.
+Dialogue: 0,0:12:00.88,0:12:04.76,Default,,0,0,0,,All I know is that while he was\Ntalking to us, he was sincere.
+Dialogue: 0,0:12:04.88,0:12:08.48,Default,,0,0,0,,Maybe you're all just letting your hurt\Nfeelings keep you from thinking clearly.
+Dialogue: 0,0:12:08.60,0:12:12.04,Default,,0,0,0,,Easy for you to say, you weren't there\Nwhen he had us attacked by pirates.
+Dialogue: 0,0:12:12.12,0:12:14.28,Default,,0,0,0,,Or when he burned down Kyoshi Island.
+Dialogue: 0,0:12:14.36,0:12:16.64,Default,,0,0,0,,Or when he tried to capture me\Nat the Fire Temple.
+Dialogue: 0,0:12:16.88,0:12:19.24,Default,,0,0,0,,Why would you even try to defend him?
+Dialogue: 0,0:12:19.32,0:12:23.28,Default,,0,0,0,,Because, Katara, you're all\Nignoring one crucial fact.
+Dialogue: 0,0:12:23.60,0:12:25.84,Default,,0,0,0,,Aang needs a firebending teacher.
+Dialogue: 0,0:12:25.92,0:12:28.24,Default,,0,0,0,,We can't think of a single person in\Nthe world to do the job.
+Dialogue: 0,0:12:28.68,0:12:32.24,Default,,0,0,0,,Now one shows upon a silver platter and\Nyou won't even think about it?
+Dialogue: 0,0:12:35.24,0:12:38.28,Default,,0,0,0,,I'm not having Zuko as my teacher.
+Dialogue: 0,0:12:38.44,0:12:39.96,Default,,0,0,0,,You're darn right you're not, buddy.
+Dialogue: 0,0:12:40.04,0:12:41.88,Default,,0,0,0,,Well, I guess that's settled.
+Dialogue: 0,0:12:42.56,0:12:46.04,Default,,0,0,0,,I'm beginning to wonder\Nwho's really the blind one around here.
+Dialogue: 0,0:12:54.76,0:12:57.12,Default,,0,0,0,,Who's there?
+Dialogue: 0,0:12:57.20,0:12:58.16,Default,,0,0,0,,Stay back.
+Dialogue: 0,0:12:58.24,0:12:59.56,Default,,0,0,0,,It's me!
+Dialogue: 0,0:13:03.28,0:13:04.72,Default,,0,0,0,,You burned my feet.
+Dialogue: 0,0:13:04.92,0:13:06.80,Default,,0,0,0,,I'm sorry, it was a mistake.
+Dialogue: 0,0:13:07.40,0:13:09.32,Default,,0,0,0,,Get away from me.
+Dialogue: 0,0:13:12.48,0:13:14.00,Default,,0,0,0,,Let me help you.
+Dialogue: 0,0:13:14.20,0:13:15.76,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:13:16.88,0:13:19.08,Default,,0,0,0,,Get off me, get off me.
+Dialogue: 0,0:13:21.80,0:13:24.20,Default,,0,0,0,,I didn't know it was you.
+Dialogue: 0,0:13:24.40,0:13:25.96,Default,,0,0,0,,Come back!
+Dialogue: 0,0:13:29.28,0:13:31.84,Default,,0,0,0,,Why am I so bad at being good?
+Dialogue: 0,0:13:42.52,0:13:44.36,Default,,0,0,0,,Has anyone seen Toph?
+Dialogue: 0,0:13:44.44,0:13:46.56,Default,,0,0,0,,I haven't seen her\Nsince she stormed off yesterday.
+Dialogue: 0,0:13:46.64,0:13:48.64,Default,,0,0,0,,Maybe she's just exploring the Air Temple.
+Dialogue: 0,0:13:48.72,0:13:51.60,Default,,0,0,0,,There are some pretty fun spots\Nto practice earthbending.
+Dialogue: 0,0:13:52.20,0:13:53.96,Default,,0,0,0,,I think we should go look for her.
+Dialogue: 0,0:13:54.16,0:13:56.00,Default,,0,0,0,,Let her have fun with her rocks.
+Dialogue: 0,0:13:56.08,0:13:57.88,Default,,0,0,0,,I'm in no rush to have her\Nyelling at us again.
+Dialogue: 0,0:13:58.20,0:14:00.24,Default,,0,0,0,,We can go check for her.
+Dialogue: 0,0:14:00.32,0:14:02.92,Default,,0,0,0,,Yeah, I want to ride that tunnel down\Nto the hall of statues again.
+Dialogue: 0,0:14:03.04,0:14:06.12,Default,,0,0,0,,It'll work a lot better now that I fixed\Nmy brakes.
+Dialogue: 0,0:14:15.64,0:14:17.20,Default,,0,0,0,,Toph, what happened?
+Dialogue: 0,0:14:17.32,0:14:18.64,Default,,0,0,0,,My feet got burned.
+Dialogue: 0,0:14:18.84,0:14:20.76,Default,,0,0,0,,No, what happened?
+Dialogue: 0,0:14:20.92,0:14:24.08,Default,,0,0,0,,I just told you, my feet got burned.
+Dialogue: 0,0:14:24.28,0:14:26.04,Default,,0,0,0,,I meant how.
+Dialogue: 0,0:14:26.24,0:14:28.40,Default,,0,0,0,,Well, I kind of went to see Zuko\Nlast night.
+Dialogue: 0,0:14:28.48,0:14:29.68,Default,,0,0,0,,You what?
+Dialogue: 0,0:14:29.76,0:14:31.28,Default,,0,0,0,,Zuko?
+Dialogue: 0,0:14:31.36,0:14:33.28,Default,,0,0,0,,I just thought he could be helpful to us
+Dialogue: 0,0:14:33.36,0:14:36.32,Default,,0,0,0,,and if I talked to him,\Nmaybe we could work something out.
+Dialogue: 0,0:14:36.60,0:14:38.00,Default,,0,0,0,,So he attacked you?
+Dialogue: 0,0:14:38.24,0:14:40.44,Default,,0,0,0,,Well, he did and he didn't.
+Dialogue: 0,0:14:40.52,0:14:42.60,Default,,0,0,0,,It was sort of an accident.
+Dialogue: 0,0:14:42.84,0:14:44.12,Default,,0,0,0,,But he did firebend at you?
+Dialogue: 0,0:14:44.20,0:14:46.52,Default,,0,0,0,,Yes.
+Dialogue: 0,0:14:46.64,0:14:50.92,Default,,0,0,0,,See, you trusted Zuko and\Nyou got burned... Literally.
+Dialogue: 0,0:14:51.00,0:14:53.16,Default,,0,0,0,,It's gonna take a while\Nfor your feet to get better.
+Dialogue: 0,0:14:53.40,0:14:54.76,Default,,0,0,0,,I wish I could've worked on them sooner.
+Dialogue: 0,0:14:55.04,0:14:56.52,Default,,0,0,0,,Yeah, me too.
+Dialogue: 0,0:14:56.60,0:14:58.68,Default,,0,0,0,,Zuko's clearly too dangerous\Nto be left alone.
+Dialogue: 0,0:14:58.96,0:15:00.48,Default,,0,0,0,,We're gonna have to go after him.
+Dialogue: 0,0:15:00.72,0:15:02.88,Default,,0,0,0,,I hate to go looking for\Na fight, but you're right.
+Dialogue: 0,0:15:03.04,0:15:06.32,Default,,0,0,0,,After what he did to Toph,\NI don't think we have a choice.
+Dialogue: 0,0:15:06.40,0:15:08.48,Default,,0,0,0,,He's crafty, but we'll find\Na way to capture him.
+Dialogue: 0,0:15:08.88,0:15:10.64,Default,,0,0,0,,Maybe just invite him back here.
+Dialogue: 0,0:15:10.72,0:15:13.44,Default,,0,0,0,,He's already offered himself up\Nas a prisoner once.
+Dialogue: 0,0:15:13.52,0:15:17.20,Default,,0,0,0,,Yeah... Get him to come back\Nand say he'll be our prisoner
+Dialogue: 0,0:15:17.40,0:15:20.16,Default,,0,0,0,,then we'll jump him and really\Nmake him our prisoner.
+Dialogue: 0,0:15:20.24,0:15:21.96,Default,,0,0,0,,He'll never suspect it.
+Dialogue: 0,0:15:22.04,0:15:24.16,Default,,0,0,0,,You are a master of surprise, Sokka.
+Dialogue: 0,0:15:26.60,0:15:28.96,Default,,0,0,0,,That's the stuff.
+Dialogue: 0,0:15:29.16,0:15:31.20,Default,,0,0,0,,Now I know how the rest of you guys feel.
+Dialogue: 0,0:15:31.56,0:15:34.20,Default,,0,0,0,,Not being able to see\Nwith your feet stinks.
+Dialogue: 0,0:16:03.96,0:16:05.48,Default,,0,0,0,,Stop!
+Dialogue: 0,0:16:05.72,0:16:09.48,Default,,0,0,0,,I don't want you\Nhunting the Avatar anymore.
+Dialogue: 0,0:16:09.64,0:16:10.96,Default,,0,0,0,,The mission is off.
+Dialogue: 0,0:16:11.04,0:16:12.76,Default,,0,0,0,,I'm ordering you to stop.
+Dialogue: 0,0:16:17.40,0:16:19.12,Default,,0,0,0,,If you keep attacking, I won't pay you.
+Dialogue: 0,0:16:19.84,0:16:23.56,Default,,0,0,0,,All right,\NI'll pay you double to stop.
+Dialogue: 0,0:17:25.04,0:17:28.96,Default,,0,0,0,,He's going to blast this whole\Nplace right off the cliffside.
+Dialogue: 0,0:17:32.16,0:17:35.24,Default,,0,0,0,,I can't step out to waterbend at him\Nwithout getting blown up.
+Dialogue: 0,0:17:35.44,0:17:38.76,Default,,0,0,0,,And I can't get a good enough\Nangle on him from down here.
+Dialogue: 0,0:17:38.92,0:17:41.52,Default,,0,0,0,,I know how to get an angle on him.
+Dialogue: 0,0:17:56.72,0:17:59.72,Default,,0,0,0,,All right, buddy, don't fail me now.
+Dialogue: 0,0:18:09.76,0:18:12.96,Default,,0,0,0,,Yeah, boomerang!
+Dialogue: 0,0:18:17.08,0:18:20.36,Default,,0,0,0,,Aw, boomerang...
+Dialogue: 0,0:19:00.40,0:19:03.56,Default,,0,0,0,,I can't believe I'm saying this,\Nbut thanks, Zuko.
+Dialogue: 0,0:19:03.76,0:19:04.96,Default,,0,0,0,,Hey, and what about me?
+Dialogue: 0,0:19:05.04,0:19:06.32,Default,,0,0,0,,I did the boomerang thing.
+Dialogue: 0,0:19:06.56,0:19:09.96,Default,,0,0,0,,Listen, I know I didn't explain\Nmyself very well yesterday.
+Dialogue: 0,0:19:10.04,0:19:12.92,Default,,0,0,0,,I've been through a lot in the past\Nfew years, and it's been hard.
+Dialogue: 0,0:19:13.84,0:19:16.84,Default,,0,0,0,,But I'm realizing that I had to\Ngo through all those things
+Dialogue: 0,0:19:16.92,0:19:18.68,Default,,0,0,0,,to learn the truth.
+Dialogue: 0,0:19:18.76,0:19:23.00,Default,,0,0,0,,I thought I had lost my honor and that\Nsomehow my father could return it to me.
+Dialogue: 0,0:19:23.20,0:19:26.04,Default,,0,0,0,,But I know now that no one can\Ngive you your honor.
+Dialogue: 0,0:19:26.28,0:19:29.52,Default,,0,0,0,,It's something you earn for yourself\Nby choosing to do what's right.
+Dialogue: 0,0:19:29.76,0:19:32.92,Default,,0,0,0,,All I want now is to play\Nmy part in ending this war.
+Dialogue: 0,0:19:33.12,0:19:37.12,Default,,0,0,0,,And I know my destiny is\Nto help you restore balance to the world.
+Dialogue: 0,0:19:38.12,0:19:40.44,Default,,0,0,0,,I'm sorry for what I did to you.
+Dialogue: 0,0:19:40.52,0:19:42.00,Default,,0,0,0,,It was an accident.
+Dialogue: 0,0:19:42.08,0:19:44.24,Default,,0,0,0,,Fire can be dangerous and wild.
+Dialogue: 0,0:19:44.32,0:19:48.08,Default,,0,0,0,,So as a firebender, I need to be more\Ncareful and control my bending
+Dialogue: 0,0:19:48.16,0:19:50.80,Default,,0,0,0,,so I don't hurt people unintentionally.
+Dialogue: 0,0:19:52.60,0:19:55.56,Default,,0,0,0,,I think you are supposed to be\Nmy firebending teacher.
+Dialogue: 0,0:19:55.80,0:19:59.60,Default,,0,0,0,,When I first tried to learn\Nfirebending, I burned Katara.
+Dialogue: 0,0:20:00.08,0:20:03.48,Default,,0,0,0,,And after that, I never wanted\Nto firebend again.
+Dialogue: 0,0:20:04.48,0:20:08.40,Default,,0,0,0,,But now I know you understand how easy\Nit is to hurt the people you love.
+Dialogue: 0,0:20:09.44,0:20:12.12,Default,,0,0,0,,I'd like you to teach me.
+Dialogue: 0,0:20:13.72,0:20:15.28,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:20:16.72,0:20:18.80,Default,,0,0,0,,I'm so happy you've accepted me\Ninto your group.
+Dialogue: 0,0:20:18.88,0:20:20.52,Default,,0,0,0,,Not so fast.
+Dialogue: 0,0:20:20.72,0:20:22.92,Default,,0,0,0,,I still have to ask my friends\Nif it's OK with them.
+Dialogue: 0,0:20:23.52,0:20:25.80,Default,,0,0,0,,Toph, you're the one that Zuko burned.
+Dialogue: 0,0:20:26.00,0:20:28.48,Default,,0,0,0,,What do you think?
+Dialogue: 0,0:20:28.56,0:20:30.48,Default,,0,0,0,,Go ahead and let him join.
+Dialogue: 0,0:20:30.56,0:20:33.28,Default,,0,0,0,,It'll give me plenty of time\Nto get back at him for burning my feet.
+Dialogue: 0,0:20:33.72,0:20:35.20,Default,,0,0,0,,Sokka?
+Dialogue: 0,0:20:36.96,0:20:39.76,Default,,0,0,0,,Hey, all I want is to defeat\Nthe Fire Lord.
+Dialogue: 0,0:20:39.96,0:20:42.84,Default,,0,0,0,,If you think this is the way to do it,\Nthen I'm all for it.
+Dialogue: 0,0:20:44.80,0:20:46.32,Default,,0,0,0,,Katara?
+Dialogue: 0,0:20:52.80,0:20:55.80,Default,,0,0,0,,I'll go along with\Nwhatever you think is right.
+Dialogue: 0,0:20:57.12,0:20:59.44,Default,,0,0,0,,I won't let you down, I promise.
+Dialogue: 0,0:21:09.84,0:21:12.84,Default,,0,0,0,,So here you go, home sweet home.
+Dialogue: 0,0:21:12.96,0:21:14.28,Default,,0,0,0,,I guess, you know, for now.
+Dialogue: 0,0:21:14.64,0:21:17.20,Default,,0,0,0,,Unpack... Lunch soon.
+Dialogue: 0,0:21:17.88,0:21:20.28,Default,,0,0,0,,Welcome aboard?
+Dialogue: 0,0:21:23.12,0:21:24.36,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:21:25.56,0:21:28.04,Default,,0,0,0,,OK, this is really, really weird.
+Dialogue: 0,0:21:36.48,0:21:41.12,Default,,0,0,0,,If I have to, I will spend every day of\Nthe rest of my life hunting the Avatar.
+Dialogue: 0,0:21:41.24,0:21:43.52,Default,,0,0,0,,I know it's my destiny to capture him.
+Dialogue: 0,0:21:43.60,0:21:47.68,Default,,0,0,0,,You know, prince Zuko,\Ndestiny is a funny thing.
+Dialogue: 0,0:21:48.16,0:21:51.36,Default,,0,0,0,,You never know how things\Nare going to work out
+Dialogue: 0,0:21:51.56,0:21:55.20,Default,,0,0,0,,but if you keep an open mind\Nand an open heart
+Dialogue: 0,0:21:55.76,0:21:59.40,Default,,0,0,0,,I promise you will find\Nyour own destiny someday.
+Dialogue: 0,0:22:07.20,0:22:11.00,Default,,0,0,0,,You might have everyone else here\Nbuying your transformation.
+Dialogue: 0,0:22:11.32,0:22:14.88,Default,,0,0,0,,But you and I both know you've struggled\Nwith doing the right thing in the past.
+Dialogue: 0,0:22:15.04,0:22:18.24,Default,,0,0,0,,So let me tell you something right now.
+Dialogue: 0,0:22:18.36,0:22:21.00,Default,,0,0,0,,You make one step backward, one slip-up,
+Dialogue: 0,0:22:21.08,0:22:23.52,Default,,0,0,0,,give me one reason\Nto think you might hurt Aang
+Dialogue: 0,0:22:23.72,0:22:26.28,Default,,0,0,0,,and you won't have to worry\Nabout your destiny anymore
+Dialogue: 0,0:22:26.64,0:22:30.24,Default,,0,0,0,,because I'll make sure your destiny\Nends right then and there...
+Dialogue: 0,0:22:30.60,0:22:33.08,Default,,0,0,0,,Permanently.
